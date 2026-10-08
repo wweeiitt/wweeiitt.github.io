@@ -43,7 +43,7 @@ My research interests include LLM/VLM based AI Agents, Reinforcement Learning, a
 
 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
 
-[[Paper]](https://arxiv.org/abs/2512.13043), [[Code]](https://github.com/weit123/GTR-Turbo) 
+[[Paper]](https://openaccess.thecvf.com/content/CVPR2026/papers/Wei_GTR-Turbo_Merged_Checkpoint_is_Secretly_a_Free_Teacher_for_Agentic_CVPR_2026_paper.pdf), [[Code]](https://github.com/weit123/GTR-Turbo) 
 </div>
 </div>
 
