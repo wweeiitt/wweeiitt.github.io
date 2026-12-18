@@ -21,13 +21,6 @@ I am a fifth-year Ph.D. Candidate at the Department of Computer Science and Tech
 
 My research interests include LLM/VLM based AI Agents, Reinforcement Learning, and Human-Computer Interaction. My research has been published in leading international AI venues, including NeurIPS, CVPR, ICCV, and TMLR. Currently, I focus on developing autonomous AI agents capable of solving complex multi-turn tasks via hybrid knowledge-data mechanisms, effectively leveraging prior knowledge from foundation models alongside environmental feedback.
 
-<!-- Welcome to see my CV in English or 中文! -->
-
-<div style="padding: 14px 20px; background-color: #e8f0fc; border-left: 6px solid #1e3a8a; border-radius: 6px; margin: 20px 0; font-size: 110%;">
-💡 <strong>I'm actively seeking job opportunities related to <span style="color: #1e3a8a;">AI Agents, LLM Post-training, and AI-Native Applications</span>!</strong> Open to research and engineering roles. Feel free to reach out!
-</div>
-
-
 # 📖 Education
 - *2022.08 - Now*: Ph.D. Student, Department of Computer Science and Technology, Tsinghua University. 
 - *2018.08 - 2022.07*: B.Eng., Department of Computer Science and Technology, Tsinghua University. 
@@ -83,7 +76,8 @@ Transactions on Machine Learning Research (TMLR), 2025
 - *2024.06 - 2026.02*: @ Tencent. AI Lab. 
 
 # 🎖 Honors and Awards
-- *2025, 2023*: Comprehensive Excellence Scholarship, Tsinghua University. 
+- *2026, 2025, 2023*: Comprehensive Excellence Scholarship, Tsinghua University. 
+- *2025*: Outstanding Student Cadre Award & Outstanding Student Counselor Award, Tsinghua University. 
 - *2024*: Tencent Rhino-Bird Elite Talent Program. 
 - *2022*: Champion of the 2022 World Intelligent Aerial Gaming Competition.
 - *2021*: First Prize in 39th Challenge Cup, Tsinghua University.
@@ -92,4 +86,4 @@ Transactions on Machine Learning Research (TMLR), 2025
 # 🔖 Other Information
 - I served as a Teaching Assistant for several courses at Tsinghua: Fundamentals of Programming (Undergraduate), Professional Practice (Undergraduate), Computer Vision (Graduate).
 - I was an Undergraduate Student Counselor at Tsinghua University for four years (*2022 - 2026*), managing student affairs and providing career guidance for undergraduates of the CS Department.
-- I enjoy a variety of sports, such as tennis, basketball, ultimate frisbee, skiing, hiking, etc.
+- I enjoy a variety of sports, such as tennis, pickleball, basketball, ultimate frisbee, skiing, hiking, etc.
